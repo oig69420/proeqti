@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>შეხვედრის დაჯავშნა</title>
+    <style>
+        :root {
+            --color-green-light: #e6f1e6;
+            --color-green-dark: #385e49;
+            --color-text-main: #333;
+            --color-white: #fff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            color: var(--color-text-main);
+            line-height: 1.6;
+            background-color: var(--color-green-light);
+        }
+
+        nav {
+            background-color: var(--color-green-dark);
+            padding: 15px 5%;
+            text-align: right;
+        }
+
+        nav a {
+            color: var(--color-white);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #f39c12;
+        }
+
+        .form-container {
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 30px;
+            background: var(--color-white);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: var(--color-green-dark);
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .form-container label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .form-container input,
+        .form-container select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .btn-submit {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: var(--color-green-dark);
+            color: var(--color-white);
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: #2c4a38;
+        }
+
+        @media (max-width: 600px) {
+            .form-container {
+                width: 90%;
+                margin: 30px auto;
+            }
+
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+        <h1>დაჯავშნეთ შეხვედრა</h1>
+        <form action="asdadae.html" method="get">
+            <label for="name">სახელი</label>
+            <input type="text" id="name" required placeholder="სახელი">
+
+            <label for="date">დაბადების თარიღი</label>
+            <input type="date" id="date" required>
+
+            <label for="time">ელ. ფოსტა</label>
+            <input type="gmail" id="gmail" required placeholder="ელ. ფოსტა">
+
+            <label for="service">სერვისის ტიპი:</label>
+            <select id="service" required>
+                <option value="" selected disabled>აირჩიე სქესი</option>
+                <option value="tax">დედრობითი</option>
+                <option value="audit">მამრობითი</option>
+            </select>
+
+            <button type="submit" class="btn-submit">დაჯავშნა</button>
+            <p style="text-align: center; margin-top: 15px; font-size: 14px;">ჩვენ დაგიდასტურებთ შეხვედრას ელ. ფოსტაზე.
+            </p>
+        </form>
+    </div>
+
+</body>
+
+</html>
